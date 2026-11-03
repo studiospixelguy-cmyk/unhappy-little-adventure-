@@ -24,3 +24,28 @@
 .notice a:hover{text-decoration:underline}
 .notice .download-hash{color:var(--cream);opacity:.8;margin-top:2px}
 @media(max-width:850px){.download-grid{grid-template-columns:1fr}.notices{grid-template-columns:1fr}.download-card{min-height:auto}}
+/* ---- reviews ---- */
+.reviews{padding-top:96px;padding-bottom:32px}
+.reviews h2,.contact h2{font-size:clamp(34px,4.6vw,58px);line-height:.98;letter-spacing:-.03em;margin:14px 0 18px;font-weight:600}
+.reviews h2 em,.contact h2 em{font-style:normal;color:var(--lime)}
+.reviews-embed{border:1px solid var(--line);background:var(--ink-soft);padding:20px;min-height:220px;margin-bottom:14px}
+.reviews-embed .utterances{max-width:100%}
+.reviews-note,.reviews-fallback{margin:0;color:var(--muted);font-size:12.5px;line-height:1.62}
+.reviews-note a,.reviews-fallback a{color:var(--lime);text-decoration:none}
+.reviews-note a:hover,.reviews-fallback a:hover{text-decoration:underline}
+
+/* ---- contact ---- */
+.contact{padding-top:64px;padding-bottom:104px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.contact-card{position:relative;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);background:var(--ink-soft);padding:26px 24px;text-decoration:none;color:var(--cream);transition:border-color .18s,background .18s,transform .18s}
+.contact-card:hover{border-color:var(--lime);background:#1d2942;transform:translateY(-2px)}
+.contact-label{font:500 10px/1 var(--mono);letter-spacing:.16em;color:var(--lime)}
+.contact-card strong{font-size:clamp(15px,1.7vw,20px);font-weight:600;letter-spacing:-.01em;word-break:break-word}
+.contact-hint{color:var(--muted);font-size:12.5px;line-height:1.55}
+.contact-arrow{position:absolute;top:22px;right:22px;color:var(--muted);font-size:15px}
+.contact-card:hover .contact-arrow{color:var(--lime)}
+.contact-tips{border:1px solid var(--line);border-left:3px solid var(--blue);background:rgba(115,198,228,.05);padding:22px 24px}
+.contact-tips h4{margin:0 0 9px;font-size:13.5px;font-weight:600}
+.contact-tips p{margin:0;color:var(--muted);font-size:12.5px;line-height:1.62}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:850px){.contact-grid{grid-template-columns:1fr}.reviews{padding-top:72px}.contact{padding-top:48px;padding-bottom:80px}}

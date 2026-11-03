@@ -90,3 +90,26 @@ GAME STATUS
 Test build, 25 playable stages; stages 26-50 are locked. Solo and same-computer
 local co-op work everywhere. Direct-IP multiplayer is experimental and has no
 matchmaking. Don't present it as a finished release.
+
+REVIEWS (section 05)
+
+The review wall is utterances (utterances.utterances.com style embed using
+https://utteranc.es): free, no ads, no tracking, and it stores each review as a
+GitHub issue in this repository. It needs a one-time app install:
+
+  1. Open https://github.com/apps/utterances and click Install.
+  2. Choose "Only select repositories" and pick unhappy-little-adventure-.
+  3. Reload the site. Reviews start working immediately; the first one creates
+     an issue automatically.
+
+Until the app is installed the review box stays blank for visitors. If you would
+rather not use GitHub logins, the fallback is email: every review link also
+points at studiopixelguy@gmail.com.
+
+To moderate: the reviews appear as issues in the repo's Issues tab. Close an
+issue to hide that review from the page.
+
+CONTACT (section 06)
+
+Email and YouTube links are plain anchors in index.html. Search for
+"studiopixelguy@gmail.com" and "@UnhappyLittleAdventure" to change them.
