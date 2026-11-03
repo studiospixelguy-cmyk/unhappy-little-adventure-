@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 22 24" shape-rendering="crispEdges" aria-label="The default Lil Pixel character as drawn in game">
+<!-- Default in-game hero, reproduced from scripts/hero_art.gd at rest. -->
+<rect x="3" y="21" width="7" height="3" fill="#141626"/><rect x="12" y="21" width="7" height="3" fill="#141626"/>
+<rect x="4" y="22" width="6" height="2" fill="#2a3a63"/><rect x="13" y="22" width="6" height="2" fill="#2a3a63"/>
+<rect x="3" y="10" width="16" height="9" fill="#141626"/><rect x="5" y="11" width="12" height="7" fill="#29b19a"/><rect x="6" y="11" width="8" height="2" fill="#63eac3"/>
+<rect x="2" y="12" width="4" height="6" fill="#141626"/><rect x="16" y="12" width="4" height="6" fill="#141626"/><rect x="3" y="13" width="2" height="4" fill="#29b19a"/><rect x="17" y="13" width="2" height="4" fill="#29b19a"/>
+<rect x="2" y="17" width="4" height="3" fill="#141626"/><rect x="16" y="17" width="4" height="3" fill="#141626"/><rect x="3" y="17" width="2" height="2" fill="#f6be8f"/><rect x="17" y="17" width="2" height="2" fill="#c99b75"/>
+<rect x="4" y="1" width="14" height="11" fill="#141626"/><rect x="5" y="2" width="12" height="8" fill="#243356"/><rect x="6" y="3" width="10" height="7" fill="#f6be8f"/><rect x="6" y="3" width="3" height="2" fill="#4b6997"/><rect x="14" y="3" width="2" height="2" fill="#4b6997"/><rect x="7" y="7" width="2" height="1" fill="#141626"/><rect x="14" y="7" width="2" height="1" fill="#141626"/><rect x="9" y="10" width="4" height="1" fill="#cd8162"/>
+<rect x="8" y="1" width="5" height="2" fill="#63eac3"/><rect x="15" y="4" width="3" height="2" fill="#63eac3"/><rect x="9" y="12" width="4" height="1" fill="#ffcc60"/>
+</svg>

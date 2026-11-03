@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101521"/><stop offset="1" stop-color="#1b2b3c"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8ac9de" stroke-opacity=".055"/></pattern><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#73c6e4" stop-opacity=".18"/><stop offset="1" stop-color="#73c6e4" stop-opacity="0"/></linearGradient></defs>
+<rect width="2560" height="1440" fill="url(#bg)"/><rect width="2560" height="1440" fill="url(#grid)"/><ellipse cx="1290" cy="720" rx="810" ry="410" fill="url(#glow)"/>
+<g fill="#d6f36a" opacity=".8"><path d="M295 355h16v48h-16zM279 371h48v16h-48z"/><path d="M2220 430h12v36h-12zM2208 442h36v12h-36z"/><path d="M1915 1000h12v36h-12zM1903 1012h36v12h-36z"/></g><g fill="#73c6e4" opacity=".8"><path d="M436 860h14v42h-14zM422 874h42v14h-42z"/><path d="M2116 760h12v36h-12zM2104 772h36v12h-36z"/></g>
+<!-- central safe area -->
+<rect x="507" y="508" width="1546" height="423" rx="8" fill="#101521" fill-opacity=".68" stroke="#ffffff" stroke-opacity=".12"/>
+<g transform="translate(640 624)"><rect x="0" y="0" width="164" height="164" rx="24" fill="#d6f36a"/><text x="82" y="104" text-anchor="middle" fill="#101521" font-family="monospace" font-size="54" font-weight="bold">ULA</text><path d="M35 132h95" stroke="#101521" stroke-width="5"/></g>
+<text x="860" y="674" fill="#f2efe7" font-family="Arial,sans-serif" font-size="83" font-weight="700" letter-spacing="-4">UNHAPPY LITTLE</text><text x="860" y="770" fill="#73c6e4" font-family="Arial,sans-serif" font-size="83" font-weight="700" letter-spacing="-4">ADVENTURE</text><text x="865" y="835" fill="#a7adba" font-family="monospace" font-size="24" letter-spacing="5">A SMALL HERO. A VERY BAD DAY.</text>
+<!-- pixel-platform motif -->
+<g transform="translate(1790 599)"><ellipse cx="154" cy="206" rx="145" ry="20" fill="#73c6e4" opacity=".15"/><rect x="45" y="136" width="220" height="33" fill="#4c91ba"/><rect x="45" y="136" width="220" height="7" fill="#a4deea"/><path d="M65 169h180l-12 30H77z" fill="#29435d"/><image href="../assets/in-game-hero.svg" x="106" y="31" width="96" height="105" image-rendering="pixelated"/></g>
+<text x="1280" y="1326" text-anchor="middle" fill="#a7adba" font-family="monospace" font-size="17" letter-spacing="3" opacity=".7">BANNER SOURCE · KEEP IMPORTANT CONTENT IN THE CENTER</text>
+</svg>
+

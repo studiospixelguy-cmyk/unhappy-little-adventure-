@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" shape-rendering="crispEdges">
+<defs>
+ <radialGradient id="heat"><stop stop-color="#ffdc68" stop-opacity=".72"/><stop offset=".5" stop-color="#ff6b22" stop-opacity=".37"/><stop offset="1" stop-color="#39121e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ring" x2="0" y2="1"><stop stop-color="#ffdc68"/><stop offset=".48" stop-color="#ff6b22"/><stop offset="1" stop-color="#d52e27"/></linearGradient>
+ <clipPath id="circle"><circle cx="400" cy="400" r="372"/></clipPath>
+ <filter id="glow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<circle cx="400" cy="400" r="390" fill="#ff6b22"/>
+<circle cx="400" cy="400" r="376" fill="#101521" stroke="url(#ring)" stroke-width="18"/>
+<g clip-path="url(#circle)">
+ <circle cx="400" cy="390" r="325" fill="url(#heat)"/>
+ <ellipse cx="400" cy="442" rx="255" ry="290" fill="#ff792a" opacity=".18" filter="url(#glow)"/>
+ <!-- chunky pixel flames, kept behind the hero -->
+ <g fill="#cf3029">
+  <path d="M65 587h44v-79h38v-86h44v-65h39v105h-36v83h-40v83H65z"/>
+  <path d="M733 587h-44v-79h-38v-86h-44v-65h-39v105h36v83h40v83h89z"/>
+  <path d="M244 189h46v-55h46V89h40v85h-38v59h-48v53h-46z"/>
+  <path d="M556 189h-46v-55h-46V89h-40v85h38v59h48v53h46z"/>
+ </g>
+ <g fill="#ff7625">
+  <path d="M105 583h42v-74h37v-72h34v106h-31v68h-38v43h-44z"/>
+  <path d="M695 583h-42v-74h-37v-72h-34v106h31v68h38v43h44z"/>
+  <path d="M292 197h38v-52h38v-53h34v77h-33v53h-39v43h-38z"/>
+  <path d="M508 197h-38v-52h-38v-53h-34v77h33v53h39v43h38z"/>
+ </g>
+ <g fill="#ffd45e">
+  <path d="M151 580h36v-65h32v54h-29v54h-39z"/>
+  <path d="M649 580h-36v-65h-32v54h29v54h39z"/>
+  <path d="M342 196h32v-47h28v62h-26v39h-34z"/>
+  <path d="M458 196h-32v-47h-28v62h26v39h34z"/>
+ </g>
+ <!-- warm pixel sparks -->
+ <g fill="#ffe99a"><path d="M163 285h14v42h-14zM149 299h42v14h-42z"/><path d="M620 325h12v36h-12zM608 337h36v12h-36z"/><path d="M265 514h10v30h-10zM255 524h30v10h-30z"/><path d="M548 475h10v30h-10zM538 485h30v10h-30z"/></g>
+ <ellipse cx="400" cy="641" rx="234" ry="26" fill="#ff8b31" opacity=".34"/>
+ <path d="M187 605h426v42H187z" fill="#26384e"/>
+ <path d="M187 605h426v12H187z" fill="#ffd45e"/>
+ <!-- exact default in-game hero art from scripts/hero_art.gd -->
+ <g transform="translate(232 237) scale(15.27 15.25)">
+  <rect x="3" y="21" width="7" height="3" fill="#141626"/><rect x="12" y="21" width="7" height="3" fill="#141626"/>
+  <rect x="4" y="22" width="6" height="2" fill="#2a3a63"/><rect x="13" y="22" width="6" height="2" fill="#2a3a63"/>
+  <rect x="3" y="10" width="16" height="9" fill="#141626"/><rect x="5" y="11" width="12" height="7" fill="#29b19a"/><rect x="6" y="11" width="8" height="2" fill="#63eac3"/>
+  <rect x="2" y="12" width="4" height="6" fill="#141626"/><rect x="16" y="12" width="4" height="6" fill="#141626"/><rect x="3" y="13" width="2" height="4" fill="#29b19a"/><rect x="17" y="13" width="2" height="4" fill="#29b19a"/>
+  <rect x="2" y="17" width="4" height="3" fill="#141626"/><rect x="16" y="17" width="4" height="3" fill="#141626"/><rect x="3" y="17" width="2" height="2" fill="#f6be8f"/><rect x="17" y="17" width="2" height="2" fill="#c99b75"/>
+  <rect x="4" y="1" width="14" height="11" fill="#141626"/><rect x="5" y="2" width="12" height="8" fill="#243356"/><rect x="6" y="3" width="10" height="7" fill="#f6be8f"/><rect x="6" y="3" width="3" height="2" fill="#4b6997"/><rect x="14" y="3" width="2" height="2" fill="#4b6997"/><rect x="7" y="7" width="2" height="1" fill="#141626"/><rect x="14" y="7" width="2" height="1" fill="#141626"/><rect x="9" y="10" width="4" height="1" fill="#cd8162"/>
+  <rect x="8" y="1" width="5" height="2" fill="#63eac3"/><rect x="15" y="4" width="3" height="2" fill="#63eac3"/><rect x="9" y="12" width="4" height="1" fill="#ffcc60"/>
+ </g>
+</g>
+<circle cx="400" cy="400" r="376" fill="none" stroke="#ffd45e" stroke-opacity=".75" stroke-width="5"/>
+</svg>

@@ -1,0 +1,3 @@
+338233727736285716a6587be3f7dc1bba4b78e975b23c9b539e0017f8013f6d  unhappy-little-adventure-windows.zip
+072d8401e3bb0a1803b2991d4f502a82a9d594839d14b477d5ffbbf80dbf2302  unhappy-little-adventure-linux.zip
+69ae791e625c98cad36625c1ecca5ecb4d75a8ce0e91e9c02507b13e490ae274  unhappy-little-adventure-android.apk
