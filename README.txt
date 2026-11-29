@@ -113,3 +113,9 @@ CONTACT (section 06)
 
 Email and TikTok links are plain anchors in index.html. Search for
 "studiopixelguy@gmail.com" and "@unhappylittleadventures" to change them.
+
+BOOK (section 07)
+
+The Amazon button points at https://www.amazon.com/dp/B0HSV1FWJ5. Change that
+href to swap the listing. The cover image belongs at assets/book-cover.png and
+is referenced from the .book-card block.
