@@ -111,5 +111,5 @@ issue to hide that review from the page.
 
 CONTACT (section 06)
 
-Email and YouTube links are plain anchors in index.html. Search for
-"studiopixelguy@gmail.com" and "@UnhappyLittleAdventure" to change them.
+Email and TikTok links are plain anchors in index.html. Search for
+"studiopixelguy@gmail.com" and "@unhappylittleadventures" to change them.
